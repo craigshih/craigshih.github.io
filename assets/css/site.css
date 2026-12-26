@@ -583,3 +583,6 @@ svg [class^="fx-"],svg [class*=" fx-"]{transform-box:fill-box;transform-origin:c
   .tagline em::after{transform:scaleX(1)}
   .ticker .track{flex-wrap:wrap;width:auto}
 }
+
+/* 動畫插圖會超出邊界，手機上避免整頁左右滑；用 clip 不影響 sticky 導覽列 */
+html,body{overflow-x:clip}
