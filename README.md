@@ -8,7 +8,7 @@
 ```
 .
 ├── index.html            ← 首頁（Bento 卡片版面：自介、數字、精選作品、經歷、競賽、能力、聯絡）
-├── en/                   ← 英文版（index.html + en/work/ 八個案例頁），右上角 中文 / EN 切換
+├── en/                   ← 英文版（index.html + en/work/ 九個案例頁），右上角 中文 / EN 切換
 ├── work/                 ← 每個案例一頁，可以單獨分享連結
 │   ├── amazon-campus.html   01 亞馬遜跨境電商人才培育計畫
 │   ├── amazon-social.html   02 亞馬遜全球開店 社群全棧運營
@@ -17,7 +17,8 @@
 │   ├── bourgeois.html       05 布爾喬亞 金融科技客戶策略
 │   ├── bm7.html             06 Bm7 詞曲創作大賽
 │   ├── radio.html           07 想見鬼想見鬼想見鬼
-│   └── finance-hub.html     08 Craig 財經站
+│   ├── finance-hub.html     08 Craig 財經站
+│   └── yitan.html           09 一碳究竟（含兩場競賽成果）
 ├── assets/css/site.css   ← 全站樣式（紅・黑・黃；顏色、字體、圓角都在最上面 :root）
 ├── assets/js/site.js     ← 手機選單、捲動進場、圖片燈箱
 ├── assets/img/           ← 圖片（WebP）；portrait.jpg 與 og.jpg 給社群分享預覽用
